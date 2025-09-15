@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|c:\\users\\testn\\onedrive\\desktop\\depi\\api\\firstapi\\firstapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439A25A0-8EA7-401B-A82B-B921D76D0E7C}|FirstAPI\\FirstAPI.csproj|solutionrelative:firstapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "FirstAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "FirstAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:25:40.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "FirstAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\appsettings.json",
+              "RelativeToolTip": "FirstAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T17:28:48.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FirstAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Program.cs",
+              "RelativeToolTip": "FirstAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:26:35.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FirstAPI\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "FirstAPI\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:39:39.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "FirstAPI\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "FirstAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:34:29.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "FirstAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "FirstAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:26:45.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
