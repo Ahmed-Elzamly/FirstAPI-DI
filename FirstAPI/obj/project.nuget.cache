@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mLJog5wLpmQ=",
+  "dgSpecHash": "+ECa3yQZr2k=",
   "success": true,
-  "projectFilePath": "C:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\FirstAPI.csproj",
+  "projectFilePath": "c:\\Users\\TESTN\\OneDrive\\Desktop\\DEPI\\API\\FirstAPI\\FirstAPI\\FirstAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\TESTN\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\TESTN\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

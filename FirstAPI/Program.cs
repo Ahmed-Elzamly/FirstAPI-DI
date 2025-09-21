@@ -18,6 +18,7 @@ namespace FirstAPI
             builder.Services.AddSwaggerGen();
             builder.Services.AddDbContext<AppDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("cs")));
+            builder.Services.AddScoped<FirstAPI.Repositories.IEmployeeRepository, FirstAPI.Repositories.EmployeeRepository>();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.

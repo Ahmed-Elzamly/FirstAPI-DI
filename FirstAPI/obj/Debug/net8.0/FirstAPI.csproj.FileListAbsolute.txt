@@ -26,7 +26,6 @@ C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\stat
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\FirstAPI.csproj.Up2Date
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\FirstAPI.dll
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\refint\FirstAPI.dll
@@ -169,3 +168,4 @@ C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\bin\Debug\net8.0\runt
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
 C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\TESTN\OneDrive\Desktop\DEPI\API\FirstAPI\FirstAPI\obj\Debug\net8.0\FirstAPI.sourcelink.json

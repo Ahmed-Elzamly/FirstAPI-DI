@@ -9,34 +9,33 @@ namespace FirstAPI.Controllers
     [ApiController]
     public class EmployeeController : ControllerBase
     {
-        private readonly AppDbContext _context;
+        private readonly FirstAPI.Repositories.IEmployeeRepository _repository;
 
-        public EmployeeController(AppDbContext context)
+        public EmployeeController(FirstAPI.Repositories.IEmployeeRepository repository)
         {
-            _context = context;
+            _repository = repository;
         }
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Employee>>> GetEmployees()
         {
-            return await _context.Employees.ToListAsync();
+            var list = await _repository.GetAllAsync();
+            return Ok(list);
         }
         [HttpGet("{id}")]
         public async Task<ActionResult<Employee>> GetEmployee(int id)
         {
-            var employee = await _context.Employees.FindAsync(id);
+            var employee = await _repository.GetByIdAsync(id);
 
             if (employee == null)
                 return NotFound();
 
-            return employee;
+            return Ok(employee);
         }
         [HttpPost]
         public async Task<ActionResult<Employee>> CreateEmployee(Employee employee)
         {
-            _context.Employees.Add(employee);
-            await _context.SaveChangesAsync();
-
-            return CreatedAtAction(nameof(GetEmployee), new { id = employee.Id }, employee);
+            var created = await _repository.AddAsync(employee);
+            return CreatedAtAction(nameof(GetEmployee), new { id = created.Id }, created);
         }
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateEmployee(int id, Employee employee)
@@ -44,15 +43,13 @@ namespace FirstAPI.Controllers
             if (id != employee.Id)
                 return BadRequest();
 
-            _context.Entry(employee).State = EntityState.Modified;
-
             try
             {
-                await _context.SaveChangesAsync();
+                await _repository.UpdateAsync(employee);
             }
             catch (DbUpdateConcurrencyException)
             {
-                if (!_context.Employees.Any(e => e.Id == id))
+                if (!await _repository.ExistsAsync(id))
                     return NotFound();
                 else
                     throw;
@@ -63,13 +60,11 @@ namespace FirstAPI.Controllers
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteEmployee(int id)
         {
-            var employee = await _context.Employees.FindAsync(id);
-            if (employee == null)
+            var existing = await _repository.GetByIdAsync(id);
+            if (existing == null)
                 return NotFound();
 
-            _context.Employees.Remove(employee);
-            await _context.SaveChangesAsync();
-
+            await _repository.DeleteAsync(id);
             return NoContent();
         }
     }
